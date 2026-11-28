@@ -44,15 +44,7 @@ This exercise was performed for learning purposes against a file provided for th
 Week3_networkwalks/
 │
 ├── README.md
-│
-├── module1-jtr/
-│   └── README.md
-│
-├── module2-networkwalks-tools/
-│   └── README.md
-│
-└── sample-files/
-    └── hash1.txt.example
+
 ```
 
 ---
